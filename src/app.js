@@ -40,8 +40,21 @@ app.use('/',userRouter);
 app.use('/',paymentRouter);
 app.use('/',chatRouter);
 
-app.use('/api', (req, res) => {
-    res.send("API is working fine...");
+// app.use('/api', (req, res) => {
+//     res.send("API is working fine...");
+// });
+// Health check
+app.get("/", (req, res) => {
+    res.status(200).json({
+        message: "DevTinder API is running successfully!"
+    });
+});
+
+// 404 handler
+app.use((req, res) => {
+    res.status(404).json({
+        error: "Route not found"
+    });
 });
 
 const server = http.createServer(app);
