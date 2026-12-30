@@ -1,13 +1,13 @@
-const { SESClient } = require("@aws-sdk/client-ses");
+// const { SESClient } = require("@aws-sdk/client-ses");
 
-const REGION = "ap-south-1";
+// const REGION = "ap-south-1";
 
-const sesClient = new SESClient({
-    region:REGION,
-    credentials:{
-       accessKeyId:process.env.AWS_ACCESS_KEY1,
-       secretAccessKey:process.env.AWS_SECRET_ACCESS_KEY
-    }
-});
+// const sesClient = new SESClient({
+//     region:REGION,
+//     credentials:{
+//        accessKeyId:process.env.AWS_ACCESS_KEY1,
+//        secretAccessKey:process.env.AWS_SECRET_ACCESS_KEY
+//     }
+// });
 
-module.exports ={sesClient};
+// module.exports ={sesClient};
